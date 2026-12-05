@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог товаров</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <p class="eyebrow">МАГАЗИН • КАТАЛОГ</p>
+      <h1>Каталог товаров</h1>
+      <p class="subtitle">Выберите нужные товары и отсортируйте каталог удобным способом.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Поиск и фильтры">
+      <div class="control search-control">
+        <label for="search">Поиск по названию</label>
+        <input id="search" type="search" placeholder="Например, наушники...">
+      </div>
+      <div class="control">
+        <label for="category">Категория</label>
+        <select id="category">
+          <option value="all">Все категории</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="sort">Сортировка по цене</label>
+        <select id="sort">
+          <option value="default">По умолчанию</option>
+          <option value="asc">Сначала дешевле</option>
+          <option value="desc">Сначала дороже</option>
+        </select>
+      </div>
+      <button id="reset" class="reset-button" type="button">Сбросить</button>
+    </section>
+
+    <div class="catalog-heading">
+      <h2>Товары</h2>
+      <p id="count" class="count" aria-live="polite"></p>
+    </div>
+
+    <section id="products" class="products" aria-live="polite"></section>
+  </main>
+</body>
+
+</html>
